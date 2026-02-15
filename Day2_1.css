@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+.paragraph{
+    color : red;
+}
+#Heading{
+    color : blue;
+    font-style : italic;
+    font-weight : bold;
+    font-size : 50px;
+    text-decoration : underline;
+}
+p {
+    color : yellow
+}
+.h-center{
+    text-align: center;
+}
+.heading2{
+    font-family : "Libertinus Keyboard" ;
+    color : yellow;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    font-size: 50px;
+    color : blue;
+    background-color: yellow;
+    background-image: url("https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQUUZH1inhMe2sHFBjPpz4GOFUK4zNb-kOMZK2sv9AyLgnygMqnAjr4Tfqaard1oVCOFn1zGAeCowfq82IY-8uDrzx4-xKbhwUQt0pZ-A");
+    background-size: cover;
+    text-align: center;
+}
